@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Leaderboard | EcoVerse</title>
+
+    <link rel="stylesheet"
+        href="../css/leaderboard.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            <span>EcoVerse</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+            <li><a href="challenges.html"><i class="fa-solid fa-seedling"></i> Challenges</a></li>
+
+            <li><a href="verify.html"><i class="fa-solid fa-camera"></i> AI Verify</a></li>
+
+            <li class="active"><a href="leaderboard.html"><i class="fa-solid fa-ranking-star"></i> Leaderboard</a></li>
+
+            <li><a href="rewards.html"><i class="fa-solid fa-medal"></i> Rewards</a></li>
+
+            <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <main class="main">
+
+        <header class="page-header">
+
+            <div>
+
+                <h1>
+
+                    🏆 Global Leaderboard
+
+                </h1>
+
+                <p>
+
+                    Compete with eco heroes around the world.
+
+                </p>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- Search -->
+
+        <section class="search-section">
+
+            <input
+                type="text"
+                placeholder="Search User">
+
+            <button>
+
+                Search
+
+            </button>
+
+        </section>
+
+
+
+        <!-- Tabs -->
+
+        <section class="tabs">
+
+            <button class="active">
+
+                Weekly
+
+            </button>
+
+            <button>
+
+                Monthly
+
+            </button>
+
+            <button>
+
+                All Time
+
+            </button>
+
+        </section>
+
+
+
+        <!-- Top Three -->
+
+        <section class="top-three">
+
+            <div class="winner second">
+
+                <img src="../assets/images/user2.jpg">
+
+                <h2>
+
+                    Rahul
+
+                </h2>
+
+                <h3>
+
+                    🥈
+
+                </h3>
+
+                <p>
+
+                    2450 XP
+
+                </p>
+
+            </div>
+
+            <div class="winner first">
+
+                <img src="../assets/images/user1.jpg">
+
+                <h2>
+
+                    Priya
+
+                </h2>
+
+                <h3>
+
+                    👑
+
+                </h3>
+
+                <p>
+
+                    2850 XP
+
+                </p>
+
+            </div>
+
+            <div class="winner third">
+
+                <img src="../assets/images/user3.jpg">
+
+                <h2>
+
+                    Akash
+
+                </h2>
+
+                <h3>
+
+                    🥉
+
+                </h3>
+
+                <p>
+
+                    2200 XP
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Leaderboard Table -->
+
+        <section class="leaderboard-table">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Rank</th>
+
+                        <th>User</th>
+
+                        <th>Level</th>
+
+                        <th>XP</th>
+
+                        <th>Badge</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+                                        <tr>
+
+                        <td>1</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user1.jpg">
+
+                                <span>Priya</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>32</td>
+
+                        <td>2850 XP</td>
+
+                        <td>👑 Earth Guardian</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user2.jpg">
+
+                                <span>Rahul</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>30</td>
+
+                        <td>2450 XP</td>
+
+                        <td>🌿 Green Hero</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user3.jpg">
+
+                                <span>Akash</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>28</td>
+
+                        <td>2200 XP</td>
+
+                        <td>🌱 Eco Master</td>
+
+                    </tr>
+
+                    <tr class="current-user">
+
+                        <td>4</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/profile.png">
+
+                                <span>You (Vishnu)</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>25</td>
+
+                        <td>1850 XP</td>
+
+                        <td>🍃 Green Explorer</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user4.jpg">
+
+                                <span>Divya</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>24</td>
+
+                        <td>1760 XP</td>
+
+                        <td>🌎 Eco Friend</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>6</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user5.jpg">
+
+                                <span>Karthik</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>23</td>
+
+                        <td>1705 XP</td>
+
+                        <td>🌱 Eco Hero</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>7</td>
+
+                        <td>
+
+                            <div class="user-info">
+
+                                <img src="../assets/images/user6.jpg">
+
+                                <span>Ananya</span>
+
+                            </div>
+
+                        </td>
+
+                        <td>22</td>
+
+                        <td>1650 XP</td>
+
+                        <td>🌿 Nature Lover</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2>12,580</h2>
+
+                <p>Active Users</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-tree"></i>
+
+                <h2>54,320</h2>
+
+                <p>Trees Planted</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h2>1,28,000</h2>
+
+                <p>Challenges Completed</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-earth-asia"></i>
+
+                <h2>98%</h2>
+
+                <p>Eco Impact Score</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Your Rank -->
+
+        <section class="rank-card">
+
+            <div class="rank-left">
+
+                <h2>
+
+                    🎯 Your Current Rank
+
+                </h2>
+
+                <h1>
+
+                    #4
+
+                </h1>
+
+                <p>
+
+                    You're only <strong>600 XP</strong>
+                    away from reaching the Top 3.
+
+                </p>
+
+            </div>
+
+            <div class="rank-right">
+
+                <button class="primary-btn">
+
+                    Complete More Challenges
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 EcoVerse | AI Powered Sustainability Platform
+
+    </p>
+
+</footer>
+
+<script src="../js/leaderboard.js"></script>
+
+</body>
+
+</html>

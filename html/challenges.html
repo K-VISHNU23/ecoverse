@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Challenges | EcoVerse</title>
+
+    <link rel="stylesheet" href="../css/challenges.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            <span>EcoVerse</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+            <li class="active"><a href="challenges.html"><i class="fa-solid fa-seedling"></i> Challenges</a></li>
+
+            <li><a href="verify.html"><i class="fa-solid fa-camera"></i> Verify</a></li>
+
+            <li><a href="leaderboard.html"><i class="fa-solid fa-ranking-star"></i> Leaderboard</a></li>
+
+            <li><a href="rewards.html"><i class="fa-solid fa-medal"></i> Rewards</a></li>
+
+            <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <header class="page-header">
+
+            <div>
+
+                <h1>
+
+                    Eco Challenges 🌱
+
+                </h1>
+
+                <p>
+
+                    Complete challenges and earn XP.
+
+                </p>
+
+            </div>
+
+            <a href="dashboard.html"
+                class="back-btn">
+
+                Dashboard
+
+            </a>
+
+        </header>
+
+
+
+        <!-- Search -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-search"></i>
+
+                <input
+                    type="text"
+                    placeholder="Search challenge">
+
+            </div>
+
+            <select>
+
+                <option>All Categories</option>
+
+                <option>Tree Plantation</option>
+
+                <option>Recycling</option>
+
+                <option>Water Saving</option>
+
+                <option>Energy Saving</option>
+
+            </select>
+
+            <select>
+
+                <option>Difficulty</option>
+
+                <option>Easy</option>
+
+                <option>Medium</option>
+
+                <option>Hard</option>
+
+            </select>
+
+        </section>
+
+
+
+        <!-- Tabs -->
+
+        <section class="tabs">
+
+            <button class="active">
+
+                Daily
+
+            </button>
+
+            <button>
+
+                Weekly
+
+            </button>
+
+            <button>
+
+                Monthly
+
+            </button>
+
+        </section>
+
+
+
+        <!-- Featured Challenge -->
+
+        <section class="featured">
+
+            <div class="featured-left">
+
+                <span class="badge">
+
+                    Featured
+
+                </span>
+
+                <h2>
+
+                    Plant One Tree
+
+                </h2>
+
+                <p>
+
+                    Plant a tree near your home and upload
+                    a clear photo for AI verification.
+
+                </p>
+
+                <div class="details">
+
+                    <span>
+
+                        ⭐ Easy
+
+                    </span>
+
+                    <span>
+
+                        🏆 +150 XP
+
+                    </span>
+
+                    <span>
+
+                        ⏳ 15 mins
+
+                    </span>
+
+                </div>
+
+                <div class="buttons">
+
+                    <a href="verify.html"
+                        class="start">
+
+                        Start Challenge
+
+                    </a>
+
+                    <button>
+
+                        ❤ Favourite
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="featured-right">
+
+                <img
+                    src="../assets/images/tree.jpg"
+                    alt="Tree">
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Challenge Cards -->
+
+        <section class="challenge-grid">
+                        <!-- Challenge Card 1 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/tree.jpg"
+                    alt="Plant Tree">
+
+                <div class="card-content">
+
+                    <span class="difficulty easy">
+
+                        Easy
+
+                    </span>
+
+                    <h3>
+
+                        Plant One Tree
+
+                    </h3>
+
+                    <p>
+
+                        Plant a tree in your locality and upload proof.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 150 XP</span>
+
+                        <span>⏳ 15 min</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:20%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Start
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 2 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/cleanup.jpg"
+                    alt="Cleanup">
+
+                <div class="card-content">
+
+                    <span class="difficulty medium">
+
+                        Medium
+
+                    </span>
+
+                    <h3>
+
+                        Community Cleanup
+
+                    </h3>
+
+                    <p>
+
+                        Clean a nearby public place and upload before-after images.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 250 XP</span>
+
+                        <span>⏳ 40 min</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:0%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Start
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 3 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/bicycle.jpg"
+                    alt="Cycle">
+
+                <div class="card-content">
+
+                    <span class="difficulty easy">
+
+                        Easy
+
+                    </span>
+
+                    <h3>
+
+                        Cycle to Work
+
+                    </h3>
+
+                    <p>
+
+                        Replace one vehicle trip with cycling.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 180 XP</span>
+
+                        <span>⏳ 30 min</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:70%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Continue
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 4 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/recycle.jpg"
+                    alt="Recycle">
+
+                <div class="card-content">
+
+                    <span class="difficulty easy">
+
+                        Easy
+
+                    </span>
+
+                    <h3>
+
+                        Plastic Recycling
+
+                    </h3>
+
+                    <p>
+
+                        Collect and recycle plastic waste responsibly.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 200 XP</span>
+
+                        <span>⏳ 20 min</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:45%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Continue
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 5 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/water.jpg"
+                    alt="Water">
+
+                <div class="card-content">
+
+                    <span class="difficulty medium">
+
+                        Medium
+
+                    </span>
+
+                    <h3>
+
+                        Save Water
+
+                    </h3>
+
+                    <p>
+
+                        Reduce daily water consumption for one full day.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 170 XP</span>
+
+                        <span>⏳ Full Day</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:60%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Continue
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 6 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/energy.jpg"
+                    alt="Energy">
+
+                <div class="card-content">
+
+                    <span class="difficulty hard">
+
+                        Hard
+
+                    </span>
+
+                    <h3>
+
+                        Energy Saver
+
+                    </h3>
+
+                    <p>
+
+                        Reduce electricity consumption for 24 hours.
+
+                    </p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 300 XP</span>
+
+                        <span>⏳ 1 Day</span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="fill" style="width:15%"></div>
+
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html"
+                            class="btn-start">
+
+                            Start
+
+                        </a>
+
+                        <button class="btn-fav">
+
+                            ❤
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+                        <!-- Challenge Card 7 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/beach.jpg" alt="Beach Cleanup">
+
+                <div class="card-content">
+
+                    <span class="difficulty hard">Hard</span>
+
+                    <h3>Beach Cleanup</h3>
+
+                    <p>Join a beach cleanup campaign and upload before & after photos.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 400 XP</span>
+
+                        <span>⏳ 2 Hours</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:10%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Start
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 8 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/compost.jpg" alt="Compost">
+
+                <div class="card-content">
+
+                    <span class="difficulty medium">Medium</span>
+
+                    <h3>Home Compost</h3>
+
+                    <p>Create a compost bin using kitchen waste.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 280 XP</span>
+
+                        <span>⏳ 45 min</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:35%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Continue
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 9 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/garden.jpg" alt="Garden">
+
+                <div class="card-content">
+
+                    <span class="difficulty easy">Easy</span>
+
+                    <h3>Grow a Plant</h3>
+
+                    <p>Grow a flower or vegetable plant at your home.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 160 XP</span>
+
+                        <span>⏳ 20 min</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:90%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Finish
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 10 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/public-transport.jpg" alt="Transport">
+
+                <div class="card-content">
+
+                    <span class="difficulty easy">Easy</span>
+
+                    <h3>Public Transport Day</h3>
+
+                    <p>Use public transport instead of a personal vehicle.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 170 XP</span>
+
+                        <span>⏳ 1 Day</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:0%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Start
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 11 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/solar.jpg" alt="Solar">
+
+                <div class="card-content">
+
+                    <span class="difficulty hard">Hard</span>
+
+                    <h3>Solar Awareness</h3>
+
+                    <p>Educate five people about renewable energy.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 350 XP</span>
+
+                        <span>⏳ 60 min</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:0%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Start
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Challenge Card 12 -->
+
+            <div class="challenge-card">
+
+                <img src="../assets/images/earth.jpg" alt="Earth">
+
+                <div class="card-content">
+
+                    <span class="difficulty hard">Hard</span>
+
+                    <h3>Earth Guardian Mission</h3>
+
+                    <p>Complete five eco activities in a single week.</p>
+
+                    <div class="challenge-meta">
+
+                        <span>🏆 500 XP</span>
+
+                        <span>⏳ Weekly</span>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="fill" style="width:25%"></div>
+                    </div>
+
+                    <div class="card-buttons">
+
+                        <a href="verify.html" class="btn-start">
+                            Continue
+                        </a>
+
+                        <button class="btn-fav">❤</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+                CHALLENGE SUMMARY
+        ========================== -->
+
+        <section class="summary">
+
+            <div class="summary-card">
+
+                <h2>Completed</h2>
+
+                <h1>42</h1>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h2>In Progress</h2>
+
+                <h1>8</h1>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h2>Total XP Earned</h2>
+
+                <h1>1850</h1>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h2>Success Rate</h2>
+
+                <h1>94%</h1>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Pagination -->
+
+        <div class="pagination">
+
+            <button>← Previous</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>Next →</button>
+
+        </div>
+
+
+
+    </main>
+
+</div>
+
+
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 EcoVerse | AI Powered Sustainability Platform
+
+    </p>
+
+</footer>
+
+<script src="../js/challenge.js"></script>
+
+</body>
+
+</html>

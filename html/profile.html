@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | EcoVerse</title>
+
+    <link rel="stylesheet"
+        href="../css/profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            <span>EcoVerse</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+            <li><a href="challenges.html"><i class="fa-solid fa-seedling"></i> Challenges</a></li>
+
+            <li><a href="verify.html"><i class="fa-solid fa-camera"></i> AI Verify</a></li>
+
+            <li><a href="leaderboard.html"><i class="fa-solid fa-ranking-star"></i> Leaderboard</a></li>
+
+            <li><a href="rewards.html"><i class="fa-solid fa-medal"></i> Rewards</a></li>
+
+            <li class="active"><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header class="page-header">
+
+            <h1>
+
+                👤 My Profile
+
+            </h1>
+
+            <button class="edit-btn">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Edit Profile
+
+            </button>
+
+        </header>
+
+
+
+        <!-- Profile Card -->
+
+        <section class="profile-card">
+
+            <div class="profile-left">
+
+                <img
+                    src="../assets/images/profile.png"
+                    id="profileImage">
+
+                <input
+                    type="file"
+                    id="uploadProfile"
+                    hidden>
+
+                <button class="change-photo">
+
+                    Change Photo
+
+                </button>
+
+            </div>
+
+            <div class="profile-right">
+
+                <h2>
+
+                    Vishnu K
+
+                </h2>
+
+                <p>
+
+                    🌱 Eco Enthusiast
+
+                </p>
+
+                <div class="profile-details">
+
+                    <div>
+
+                        <strong>Email</strong>
+
+                        <span>
+
+                            vishnu@email.com
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Mobile</strong>
+
+                        <span>
+
+                            +91 9876543210
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Location</strong>
+
+                        <span>
+
+                            Chennai, India
+
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Joined</strong>
+
+                        <span>
+
+                            July 2026
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <h2>
+
+                    12
+
+                </h2>
+
+                <p>
+
+                    Day Streak
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h2>
+
+                    1850
+
+                </h2>
+
+                <p>
+
+                    Total XP
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-tree"></i>
+
+                <h2>
+
+                    28
+
+                </h2>
+
+                <p>
+
+                    Trees Planted
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-ranking-star"></i>
+
+                <h2>
+
+                    #4
+
+                </h2>
+
+                <p>
+
+                    Global Rank
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Earned Badges -->
+
+        <section class="badge-section">
+
+            <h2>
+
+                🏅 Earned Badges
+
+            </h2>
+
+            <div class="badge-grid">
+                                <div class="badge-card">
+
+                    🌱
+
+                    <h3>
+
+                        Eco Beginner
+
+                    </h3>
+
+                    <p>
+
+                        First challenge completed.
+
+                    </p>
+
+                </div>
+
+                <div class="badge-card">
+
+                    🌿
+
+                    <h3>
+
+                        Green Hero
+
+                    </h3>
+
+                    <p>
+
+                        Completed 20 eco challenges.
+
+                    </p>
+
+                </div>
+
+                <div class="badge-card">
+
+                    🌍
+
+                    <h3>
+
+                        Earth Guardian
+
+                    </h3>
+
+                    <p>
+
+                        Saved over 100kg CO₂.
+
+                    </p>
+
+                </div>
+
+                <div class="badge-card locked">
+
+                    🔒
+
+                    <h3>
+
+                        Climate Champion
+
+                    </h3>
+
+                    <p>
+
+                        Complete 100 challenges.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Eco Progress -->
+
+        <section class="progress-section">
+
+            <div class="progress-card">
+
+                <h2>
+
+                    📈 Eco Progress
+
+                </h2>
+
+                <div class="progress-item">
+
+                    <span>Level Progress</span>
+
+                    <span>78%</span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div class="fill"
+                        style="width:78%"></div>
+
+                </div>
+
+                <div class="progress-item">
+
+                    <span>Weekly Goal</span>
+
+                    <span>6 / 7</span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div class="fill"
+                        style="width:86%"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Challenge History -->
+
+        <section class="history-section">
+
+            <h2>
+
+                🌱 Recent Challenges
+
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Date</th>
+
+                        <th>Challenge</th>
+
+                        <th>XP</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>10 Aug 2026</td>
+
+                        <td>Plant One Tree</td>
+
+                        <td>150 XP</td>
+
+                        <td>
+
+                            <span class="success">
+
+                                Completed
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>09 Aug 2026</td>
+
+                        <td>Plastic Recycling</td>
+
+                        <td>200 XP</td>
+
+                        <td>
+
+                            <span class="success">
+
+                                Completed
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>08 Aug 2026</td>
+
+                        <td>Beach Cleanup</td>
+
+                        <td>300 XP</td>
+
+                        <td>
+
+                            <span class="pending">
+
+                                Pending Verification
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+
+        <!-- Settings -->
+
+        <section class="settings-section">
+
+            <h2>
+
+                ⚙ Account Settings
+
+            </h2>
+
+            <div class="setting-item">
+
+                <label>
+
+                    Full Name
+
+                </label>
+
+                <input
+                    type="text"
+                    value="Vishnu K">
+
+            </div>
+
+            <div class="setting-item">
+
+                <label>
+
+                    Email
+
+                </label>
+
+                <input
+                    type="email"
+                    value="vishnu@email.com">
+
+            </div>
+
+            <div class="setting-item">
+
+                <label>
+
+                    Mobile
+
+                </label>
+
+                <input
+                    type="text"
+                    value="+91 9876543210">
+
+            </div>
+
+            <div class="setting-item">
+
+                <label>
+
+                    New Password
+
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="********">
+
+            </div>
+
+            <div class="toggle-setting">
+
+                <span>
+
+                    🌙 Dark Mode
+
+                </span>
+
+                <label class="switch">
+
+                    <input type="checkbox">
+
+                    <span class="slider"></span>
+
+                </label>
+
+            </div>
+
+            <div class="profile-buttons">
+
+                <button class="save-btn">
+
+                    Save Changes
+
+                </button>
+
+                <button class="download-btn">
+
+                    Download Eco Report
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 EcoVerse | AI Powered Sustainability Platform
+
+    </p>
+
+</footer>
+
+
+
+<script src="../js/profile.js"></script>
+
+</body>
+
+</html>
