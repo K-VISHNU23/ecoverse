@@ -1,0 +1,741 @@
+@import url("variables.css");
+
+/* ==========================================
+   VERIFY PAGE
+========================================== */
+
+body{
+
+    background:#F4F7FA;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.main{
+
+    margin-left:270px;
+
+    padding:35px;
+
+}
+
+
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.page-header{
+
+    margin-bottom:35px;
+
+}
+
+.page-header h1{
+
+    color:var(--text);
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* ==========================================
+   CHALLENGE INFO
+========================================== */
+
+.challenge-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    margin-bottom:35px;
+
+}
+
+.challenge-card img{
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+}
+
+.challenge-card h2{
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* ==========================================
+   UPLOAD SECTION
+========================================== */
+
+.upload-section{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* ==========================================
+   DRAG & DROP
+========================================== */
+
+.upload-box{
+
+    background:white;
+
+    border:3px dashed #22C55E;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.upload-box:hover{
+
+    background:#F0FFF5;
+
+}
+
+.upload-box i{
+
+    font-size:70px;
+
+    color:var(--primary);
+
+    margin-bottom:25px;
+
+}
+
+.upload-box h2{
+
+    margin-bottom:15px;
+
+}
+
+.upload-box p{
+
+    margin-bottom:25px;
+
+}
+
+#uploadBtn{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#uploadBtn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+
+/* ==========================================
+   IMAGE PREVIEW
+========================================== */
+
+.preview-box{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.preview-box img{
+
+    width:100%;
+
+    max-height:420px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+}
+/* ==========================================
+   VERIFICATION SECTION
+========================================== */
+
+.verification-section{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+}
+
+.verification-card,
+
+.result-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+/* ==========================================
+   AI SCANNER
+========================================== */
+
+.ai-animation{
+
+    position:relative;
+
+    width:220px;
+
+    height:220px;
+
+    margin:30px auto;
+
+    border-radius:50%;
+
+    border:6px solid #E5E7EB;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.ai-animation i{
+
+    font-size:70px;
+
+    color:var(--primary);
+
+    z-index:2;
+
+}
+
+.scanner{
+
+    position:absolute;
+
+    width:100%;
+
+    height:6px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #22C55E,
+        transparent
+    );
+
+    animation:scan 2s linear infinite;
+
+}
+
+@keyframes scan{
+
+    0%{
+
+        top:0;
+
+    }
+
+    100%{
+
+        top:100%;
+
+    }
+
+}
+
+#statusText{
+
+    margin-top:20px;
+
+    font-weight:600;
+
+}
+
+
+
+/* ==========================================
+   RESULT CARD
+========================================== */
+
+.result-icon{
+
+    width:100px;
+
+    height:100px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:25px auto;
+
+    font-size:50px;
+
+}
+
+.success{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.failed{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+
+
+/* ==========================================
+   CONFIDENCE SCORE
+========================================== */
+
+.confidence-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    margin-bottom:35px;
+
+    text-align:center;
+
+}
+
+.confidence-circle{
+
+    width:180px;
+
+    height:180px;
+
+    margin:30px auto;
+
+    border-radius:50%;
+
+    border:12px solid #22C55E;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.confidence-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#E5E7EB;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-top:25px;
+
+}
+
+#confidenceFill{
+
+    width:0;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #22C55E,
+        #3B82F6
+    );
+
+    transition:.5s;
+
+}
+
+
+
+/* ==========================================
+   AI ANALYSIS
+========================================== */
+
+.analysis-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+.analysis-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.analysis-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.analysis-card i{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+.primary-btn,
+
+.secondary-btn{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.primary-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+.secondary-btn{
+
+    background:#EEF2F7;
+
+}
+
+.secondary-btn:hover{
+
+    background:#E2E8F0;
+
+}
+
+
+
+/* ==========================================
+   GLASS EFFECT
+========================================== */
+
+.glass{
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.4);
+
+}
+
+
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+.verification-card,
+
+.result-card,
+
+.analysis-card,
+
+.confidence-card{
+
+    animation:fadeUp .7s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.analysis-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:992px){
+
+.verification-section{
+
+grid-template-columns:1fr;
+
+}
+
+.upload-section{
+
+grid-template-columns:1fr;
+
+}
+
+.main{
+
+margin-left:90px;
+
+}
+
+.sidebar{
+
+width:80px;
+
+}
+
+.sidebar span{
+
+display:none;
+
+}
+
+}
+
+
+
+@media(max-width:768px){
+
+.analysis-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.action-buttons{
+
+flex-direction:column;
+
+}
+
+.challenge-card{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.challenge-card img{
+
+width:100%;
+
+height:240px;
+
+}
+
+}
+
+
+
+@media(max-width:576px){
+
+.sidebar{
+
+display:none;
+
+}
+
+.main{
+
+margin-left:0;
+
+padding:20px;
+
+}
+
+.ai-animation{
+
+width:180px;
+
+height:180px;
+
+}
+
+.confidence-circle{
+
+width:150px;
+
+height:150px;
+
+font-size:1.6rem;
+
+}
+
+}

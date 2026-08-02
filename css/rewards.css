@@ -1,0 +1,630 @@
+@import url("variables.css");
+
+/* ==========================================
+   REWARDS PAGE
+========================================== */
+
+body{
+
+    background:#F5F7FA;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.main{
+
+    margin-left:270px;
+
+    padding:35px;
+
+}
+
+
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.page-header{
+
+    margin-bottom:35px;
+
+}
+
+.page-header h1{
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* ==========================================
+   WALLET
+========================================== */
+
+.wallet{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-bottom:45px;
+
+}
+
+.wallet-card{
+
+    background:linear-gradient(
+        135deg,
+        #22C55E,
+        #16A34A
+    );
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(34,197,94,.25);
+
+    transition:.35s;
+
+}
+
+.wallet-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.wallet-card i{
+
+    font-size:48px;
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
+
+.wallet-card h2{
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.wallet-card p{
+
+    color:white;
+
+    opacity:.9;
+
+}
+
+
+
+/* ==========================================
+   BADGES
+========================================== */
+
+.badges{
+
+    margin-bottom:45px;
+
+}
+
+.section-title{
+
+    margin-bottom:25px;
+
+}
+
+.badge-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.badge-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.badge-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.badge-card h3{
+
+    margin:18px 0 10px;
+
+}
+
+.badge-card p{
+
+    font-size:14px;
+
+}
+
+.badge-card.locked{
+
+    opacity:.45;
+
+}
+
+
+
+/* ==========================================
+   REWARD GRID
+========================================== */
+
+.reward-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+.reward-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.reward-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.reward-card img{
+
+    width:100%;
+
+    height:200px;
+
+    object-fit:cover;
+
+}
+
+.reward-card h3{
+
+    margin:25px 25px 12px;
+
+}
+
+.reward-card p{
+
+    margin:0 25px 25px;
+
+}
+/* ==========================================
+   REWARD FOOTER
+========================================== */
+
+.reward-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 25px 25px;
+
+}
+
+.reward-footer span{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:var(--primary);
+
+}
+
+.redeem-btn{
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-dark)
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.redeem-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(34,197,94,.3);
+
+}
+
+
+
+/* ==========================================
+   HISTORY
+========================================== */
+
+.history{
+
+    margin-top:50px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.history h2{
+
+    margin-bottom:25px;
+
+}
+
+.history table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.history th{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:16px;
+
+    text-align:left;
+
+}
+
+.history td{
+
+    padding:16px;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+.history tr:hover{
+
+    background:#F8FAFC;
+
+}
+
+
+
+/* ==========================================
+   STATUS
+========================================== */
+
+.success{
+
+    display:inline-block;
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.pending{
+
+    display:inline-block;
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+.wallet-card,
+
+.badge-card,
+
+.reward-card,
+
+.history{
+
+    animation:fadeUp .7s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.wallet{
+
+grid-template-columns:1fr;
+
+}
+
+.badge-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:992px){
+
+.main{
+
+margin-left:90px;
+
+padding:25px;
+
+}
+
+.sidebar{
+
+width:80px;
+
+}
+
+.sidebar span{
+
+display:none;
+
+}
+
+.reward-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:768px){
+
+.reward-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.badge-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.history{
+
+overflow-x:auto;
+
+}
+
+.history table{
+
+min-width:700px;
+
+}
+
+}
+
+
+
+@media(max-width:576px){
+
+.sidebar{
+
+display:none;
+
+}
+
+.main{
+
+margin-left:0;
+
+padding:20px;
+
+}
+
+.wallet{
+
+grid-template-columns:1fr;
+
+}
+
+.page-header{
+
+text-align:center;
+
+}
+
+}
+
+
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+body.dark{
+
+background:#0F172A;
+
+}
+
+body.dark .wallet-card{
+
+background:linear-gradient(
+135deg,
+#15803D,
+#166534
+);
+
+}
+
+body.dark .badge-card,
+
+body.dark .reward-card,
+
+body.dark .history{
+
+background:#1E293B;
+
+color:white;
+
+}
+
+body.dark .history td{
+
+border-color:#334155;
+
+}
+
+body.dark p{
+
+color:#CBD5E1;
+
+}
+
+body.dark .redeem-btn{
+
+background:var(--primary);
+
+}
+
+
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+.history::-webkit-scrollbar{
+
+height:8px;
+
+}
+
+.history::-webkit-scrollbar-thumb{
+
+background:var(--primary);
+
+border-radius:20px;
+
+}
+
+.history::-webkit-scrollbar-track{
+
+background:#E5E7EB;
+
+}
